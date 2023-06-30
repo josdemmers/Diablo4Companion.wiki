@@ -44,7 +44,7 @@ This folder contains the left-top-border of the item tooltips. Add one for rare,
 
 ### Types
 
-This folder contains all the item types. I recommend to follow the [2560x1440-Lite](https://github.com/josdemmers/Diablo4Companion/tree/master/D4Companion/Images/2560x1440-Lite) example which uses the `weapon_all.png`. Then you only need one image instead of one for each item type. In this case you can skip the `offhand_focus_rare.png` and `offhand_focus_legendary.png` as well. This is because they also use `Damage Per Second`.
+This folder contains all the item types. I recommend to follow the [2560x1440-Lite](https://github.com/josdemmers/Diablo4Companion/tree/master/D4Companion/Images/2560x1440-Lite) example which uses the `weapon_all.png`. Then you only need one image instead of one for each weapon item type. In this case you can skip the `offhand_focus_rare.png` and `offhand_focus_legendary.png` as well. This is because they also use `Damage Per Second`.
 
 ## Capture images
 
