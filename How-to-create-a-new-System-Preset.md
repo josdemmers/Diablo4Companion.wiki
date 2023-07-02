@@ -42,7 +42,7 @@ See 2560x1440 for an example:
 
 In this folder you drop all the affixes you want to be able to detect.
 
-### Affixes
+### Aspects
 
 In this folder you drop all the aspects you want to be able to detect.
 
