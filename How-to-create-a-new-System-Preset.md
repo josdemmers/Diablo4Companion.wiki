@@ -14,6 +14,8 @@ See 2560x1440 for an example:
 \---D4Companion:.
     \---Affixes
         |
+    \---Aspects
+        |
     \---Tooltips
         |    tooltip_legendary.png
         |    tooltip_rare.png
@@ -31,12 +33,18 @@ See 2560x1440 for an example:
         |    ring_*.png
         |    weapon_*.png
         |
-    |   dot.png        
+    |   dot-affixes_1.png
+    |   dot-affixes_2.png
+    |   dot-aspects_1.png
 ```
 
 ### Affixes
 
 In this folder you drop all the affixes you want to be able to detect.
+
+### Affixes
+
+In this folder you drop all the aspects you want to be able to detect.
 
 ### Tooltips
 
