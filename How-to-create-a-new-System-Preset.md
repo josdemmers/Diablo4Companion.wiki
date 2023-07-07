@@ -1,13 +1,16 @@
+```diff
+- Note: Under construction for the v1.1.0.0 update. Wiki will be updated later today.
+```
+
 The settings menu allows you to switch between `System presets` matching your resolution.
 Follow the steps on this page to create your own.
 
-![Usage-3](https://github.com/josdemmers/Diablo4Companion/blob/master/readme/readme-usage-003.png)
+<img src="https://github.com/josdemmers/Diablo4Companion/blob/master/readme/readme-usage-003.png" height="300">
 
 ## Folder structure
 
 See 2560x1440 for an example:
-- [2560x1440](https://github.com/josdemmers/Diablo4Companion/tree/master/D4Companion/Images/2560x1440)
-- [2560x1440-Lite](https://github.com/josdemmers/Diablo4Companion/tree/master/D4Companion/Images/2560x1440-Lite)
+- [2560x1440](https://github.com/josdemmers/Diablo4Companion/tree/master/D4Companion/Images/2560x1440_SMF)
 
 
 ```
@@ -17,9 +20,8 @@ See 2560x1440 for an example:
     \---Aspects
         |
     \---Tooltips
-        |    tooltip_legendary.png
-        |    tooltip_rare.png
-        |    tooltip_unique.png
+        |    tooltip_all_equip.png
+        |    tooltip_all_unequip.png
         |
     \---Types
         |    amulet_*.png
@@ -48,12 +50,23 @@ In this folder you drop all the aspects you want to be able to detect.
 
 ### Tooltips
 
-This folder contains the left-top-border of the item tooltips. Add one for rare, legendary, and unique.
+This folder contains the equip and unequip icons.
 
 ### Types
 
-This folder contains all the item types. I recommend to follow the [2560x1440-Lite](https://github.com/josdemmers/Diablo4Companion/tree/master/D4Companion/Images/2560x1440-Lite) example which uses the `weapon_all.png`. Then you only need one image instead of one for each weapon item type. In this case you can skip the `offhand_focus_rare.png` and `offhand_focus_legendary.png` as well. This is because they also use `Damage Per Second`.
+This folder contains all the item types. When using the `Lite mode` you only need the `weapon_all.png` image instead of a specific image for each weapon type. `Lite mode` will look for all items containing `Damage Per Second`.
 
 ## Capture images
 
 You can easily capture the required images by pressing `Shift + Windows Key + S`. Then use the snipping tool to draw a rectangle around the part you want to capture.
+
+<img src="https://github.com/josdemmers/Diablo4Companion/blob/master/readme/wiki-systempreset-001.png" height="400">
+
+1. Place the item types in the `Types` folder.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
