@@ -70,3 +70,17 @@ You can easily capture the required images by pressing `Shift + Windows Key + S`
 6. Save the aspect location as `dot-aspects_1.png`.
 7. Save all the aspects in the `Aspects` folder.
 8. Save both the equip and unequip images in the `Tooltips` folder. Use `tooltip_all_equip.png` and `tooltip_all_unequip.png`.
+
+## Testing
+
+Start by creating the two tooltip images `tooltip_all_equip.png` and `tooltip_all_unequip.png` and save them in your `Tooltips` folder.
+- Now start the app, go to `Settings`, and choose your `System preset`.
+- Go to `Tooltips` and enable the `Affix Overlay`.
+- Go to `Debug` and check if the tooltip is detected. You should see a red rectangle like in the image below.
+
+<img src="https://github.com/josdemmers/Diablo4Companion/blob/master/readme/wiki-systempreset-002.png" height="400">
+
+If the width does not match the tooltip you can adjust it using the `Tooltip width` setting.
+
+- Next step is to collect all the other required images. You can use the debug tab for those images as well.
+
