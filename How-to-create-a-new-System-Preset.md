@@ -3,11 +3,19 @@ Follow the steps on this page to create your own.
 
 <img src="https://github.com/josdemmers/Diablo4Companion/blob/master/readme/readme-usage-003.png" height="300">
 
+## Naming convention
+
+To keep all system presets organized the folder name should contain the resolution and relevant in-game settings.
+For example:
+```
+3840_2160_HLF : HDR Large Font
+2560_1400_SMF : SDR Medium Font
+1920_1080_HSF : HDR Small Font
+```
+
 ## Folder structure
 
-See 2560x1440 for an example:
-- [2560x1440](https://github.com/josdemmers/Diablo4Companion/tree/master/D4Companion/Images/2560x1440_SMF)
-
+See [2560x1440_SMF](https://github.com/josdemmers/Diablo4Companion/tree/master/D4Companion/Images/2560x1440_SMF) for an example:
 
 ```
 \---D4Companion:.
