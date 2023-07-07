@@ -1,7 +1,3 @@
-```diff
-- Note: Under construction for the v1.1.0.0 update. Wiki will be updated later today.
-```
-
 The settings menu allows you to switch between `System presets` matching your resolution.
 Follow the steps on this page to create your own.
 
@@ -42,19 +38,23 @@ See 2560x1440 for an example:
 
 ### Affixes
 
-In this folder you drop all the affixes you want to be able to detect.
+In this folder you save all the affixes you want to detect.
+File names do not matter.
 
 ### Aspects
 
-In this folder you drop all the aspects you want to be able to detect.
+In this folder you save all the aspects you want to detect.
+File names do not matter.
 
 ### Tooltips
 
-This folder contains the equip and unequip icons.
+This folder contains the equip and unequip images.
+Make sure to use the file names as shown in the example.
 
 ### Types
 
 This folder contains all the item types. When using the `Lite mode` you only need the `weapon_all.png` image instead of a specific image for each weapon type. `Lite mode` will look for all items containing `Damage Per Second`.
+Make sure to use the file names as shown in the example.
 
 ## Capture images
 
@@ -62,11 +62,11 @@ You can easily capture the required images by pressing `Shift + Windows Key + S`
 
 <img src="https://github.com/josdemmers/Diablo4Companion/blob/master/readme/wiki-systempreset-001.png" height="400">
 
-1. Place the item types in the `Types` folder.
-2.
-3.
-4.
-5.
-6.
-7.
-8.
+1. Save the item types in the `Types` folder.
+2. Needed to detect all weapons. Name this one `weapon_all.png` and save it in the `Types` folder. 
+3. Save the rerolled affix location as `dot-affixes_2.png`.
+4. Save the affix location as `dot-affixes_1.png`.
+5. Save all the affixes in the `Affixes` folder.
+6. Save the aspect location as `dot-aspects_1.png`.
+7. Save all the aspects in the `Aspects` folder.
+8. Save both the equip and unequip images in the `Tooltips` folder. Use `tooltip_all_equip.png` and `tooltip_all_unequip.png`.
