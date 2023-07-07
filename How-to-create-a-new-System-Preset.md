@@ -82,5 +82,5 @@ Start by creating the two tooltip images `tooltip_all_equip.png` and `tooltip_al
 
 If the width does not match the tooltip you can adjust it using the `Tooltip width` setting.
 
-- Next step is to collect all the other required images. You can use the debug tab for those images as well.
+- Next step is to collect all the other required images. You can use the debug tab to test those images as well.
 
