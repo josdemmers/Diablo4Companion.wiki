@@ -34,7 +34,7 @@ For example:
 
 ## Folder structure
 
-See [2560x1440_SMF](https://github.com/josdemmers/Diablo4Companion/tree/master/D4Companion/Images/2560x1440_SMF) for an example:
+See [2560x1440_SMF_en](https://github.com/josdemmers/Diablo4Companion/tree/master/D4Companion/Images/2560x1440_SMF_en) for an example:
 
 ```
 \---D4Companion:.
