@@ -5,13 +5,32 @@ Follow the steps on this page to create your own.
 
 ## Naming convention
 
-To keep all system presets organized the folder name should contain the resolution and relevant in-game settings.
+To keep all system presets organized the folder name should contain the resolution and relevant in-game settings, including the language.
 For example:
 ```
-3840_2160_HLF : HDR Large Font
-2560_1400_SMF : SDR Medium Font
-1920_1080_HSF : HDR Small Font
+3840x2160_HLF_en : HDR Large Font, English
+2560x1400_SMF_en : SDR Medium Font, English
+1920x1080_HSF_en : HDR Small Font, English
 ```
+
+### Languages
+
+| Language | code |
+| --- | --- |
+| English | en  |
+| Brazilian Portuguese | pt-br |
+| Chinese (Simplified) | zh-CN |
+| Chinese (Traditional) | zh-CHT |
+| French | fr  |
+| German | de  |
+| Italian | it  |
+| Japanese | ja  |
+| Korean | ko  |
+| Polish | pl  |
+| Russian | ru  |
+| Spanish (EU) | es-ES |
+| Spanish (AL) | es-US |
+| Turkish | tr  |
 
 ## Folder structure
 
