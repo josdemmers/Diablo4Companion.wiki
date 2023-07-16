@@ -43,8 +43,7 @@ See [2560x1440_SMF_en](https://github.com/josdemmers/Diablo4Companion/tree/maste
     \---Aspects
         |
     \---Tooltips
-        |    tooltip_all_equip.png
-        |    tooltip_all_unequip.png
+        |    tooltip_all.png
         |
     \---Types
         |    amulet_*.png
