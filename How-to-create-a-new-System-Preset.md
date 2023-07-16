@@ -55,6 +55,7 @@ See [2560x1440_SMF_en](https://github.com/josdemmers/Diablo4Companion/tree/maste
         |    pants_*.png
         |    ranged_*.png
         |    ring_*.png
+        |    sigil_all.png
         |    weapon_*.png
         |
     |   dot-affixes_1.png
