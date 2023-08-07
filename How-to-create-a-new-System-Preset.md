@@ -125,8 +125,8 @@ Another option is to create a pull request. This requires the following steps:
 ### systempresets.json
 
 * FileName: Name of the zip file.
-* Resolution: In-game resolution
-* Config: In-game settings
-* Language: In-game settins. (See [languages](https://github.com/josdemmers/Diablo4Companion/wiki/How-to-create-a-new-System-Preset#languages))
-* TooltipWidth: App settings. (See debug)
-* BrightnessThreshold": App settins. (See debug)
+* Resolution: In-game setting.
+* Config: In-game setting.
+* Language: In-game setting. (See [languages](https://github.com/josdemmers/Diablo4Companion/wiki/How-to-create-a-new-System-Preset#languages))
+* TooltipWidth: App setting. (See debug)
+* BrightnessThreshold": App setting. (See debug)
