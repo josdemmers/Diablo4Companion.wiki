@@ -34,7 +34,7 @@ For example:
 
 ## Folder structure
 
-See [2560x1440_SMF_en](https://github.com/josdemmers/Diablo4Companion/tree/master/D4Companion/Images/2560x1440_SMF_en) for an example:
+See [2560x1440_SMF_en](https://github.com/josdemmers/Diablo4Companion/tree/master/downloads/systempresets/images/2560x1440_SMF_en) for an example:
 
 ```
 \---D4Companion:.
@@ -91,7 +91,7 @@ You can easily capture the required images by pressing `Shift + Windows Key + S`
 
 1. Save the item types in the `Types` folder.
 2. Needed to detect all weapons. Name this one `weapon_all.png` and save it in the `Types` folder. 
-3. Save the rerolled affix location as `dot-affixes_2.png`.
+3. Save the enchanted affix location as `dot-affixes_2.png`.
 4. Save the affix location as `dot-affixes_1.png`.
 5. Save all the affixes in the `Affixes` folder.
 6. Save the aspect location as `dot-aspects_1.png`.
@@ -124,9 +124,9 @@ Another option is to create a pull request. This requires the following steps:
 
 ### systempresets.json
 
-FileName: Name of the zip file.
-Resolution: In-game resolution
-Config: In-game settings
-Language: In-game settins. (See [languages](https://github.com/josdemmers/Diablo4Companion/wiki/How-to-create-a-new-System-Preset#languages))
-TooltipWidth: App settings. (See debug)
-BrightnessThreshold": App settins. (See debug)
+* FileName: Name of the zip file.
+* Resolution: In-game resolution
+* Config: In-game settings
+* Language: In-game settins. (See [languages](https://github.com/josdemmers/Diablo4Companion/wiki/How-to-create-a-new-System-Preset#languages))
+* TooltipWidth: App settings. (See debug)
+* BrightnessThreshold": App settins. (See debug)
