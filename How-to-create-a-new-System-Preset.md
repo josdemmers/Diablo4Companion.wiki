@@ -101,13 +101,32 @@ You can easily capture the required images by pressing `Shift + Windows Key + S`
 ## Testing
 
 Start by creating the tooltip image `tooltip_all.png` and save it in your `Tooltips` folder.
-- Now start the app, go to `Settings`, and choose your `System preset`.
-- Go to `Tooltips` and enable the `Affix Overlay`.
-- Go to `Debug` and check if the tooltip is detected. You should see a red rectangle like in the image below.
+* Now start the app, go to `Settings`, and choose your `System preset`.
+* Go to `Tooltips` and enable the `Affix Overlay`.
+* Go to `Debug` and check if the tooltip is detected. You should see a red rectangle like in the image below.
 
 <img src="https://github.com/josdemmers/Diablo4Companion/blob/master/readme/wiki-systempreset-002.png" height="400">
 
 If the width does not match the tooltip you can adjust it using the `Tooltip width` setting.
 
-- Next step is to collect all the other required images. You can use the debug tab to test those images as well.
+* Next step is to collect all the other required images. You can use the debug tab to test those images as well.
 
+## Sharing
+
+You can share your created preset with others by sending me zip file containing all the images.
+* Create a new GitHub issue and add your zip file as attachment.
+* Or post the zip file on Discord.
+
+Another option is to create a pull request. This requires the following steps:
+1. Add your images in: `https://github.com/josdemmers/Diablo4Companion/tree/master/downloads/systempresets/images`
+2. Add your zip file in: `https://github.com/josdemmers/Diablo4Companion/tree/master/downloads/systempresets`
+3. Update `https://github.com/josdemmers/Diablo4Companion/blob/master/downloads/systempresets/systempresets.json`
+
+### systempresets.json
+
+FileName: Name of the zip file.
+Resolution: In-game resolution
+Config: In-game settings
+Language: In-game settins. (See [languages](https://github.com/josdemmers/Diablo4Companion/wiki/How-to-create-a-new-System-Preset#languages))
+TooltipWidth: App settings. (See debug)
+BrightnessThreshold": App settins. (See debug)
