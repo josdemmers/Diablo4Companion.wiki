@@ -129,4 +129,4 @@ Another option is to create a pull request. This requires the following steps:
 * Config: In-game setting.
 * Language: In-game setting. (See [languages](https://github.com/josdemmers/Diablo4Companion/wiki/How-to-create-a-new-System-Preset#languages))
 * TooltipWidth: App setting. (See debug)
-* BrightnessThreshold": App setting. (See debug)
+* BrightnessThreshold: App setting. (See debug)
