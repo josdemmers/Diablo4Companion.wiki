@@ -13,7 +13,7 @@ The easiest way to add new Affixes is by pressing `Shift+Windows+S`. Then you ca
 
 ## Sharing
 
-You can share your added affixes with others by sending me zip file containing all the images.
+You can share your added affixes with others by sending me a zip file containing all the images.
 * Create a new GitHub issue and add your zip file as attachment.
 * Or post the zip file on [Discord](https://discord.gg/NTZu8Px).
 
