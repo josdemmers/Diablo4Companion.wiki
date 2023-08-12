@@ -1,5 +1,5 @@
 The app works by using image recognition. Meaning you need an image for each affix you want to detect.
-The available system presets already contain a lot of affixes but not all. But you can add any missing affix yourself.
+The available system presets already contain a lot of affixes but not all. You can however add any missing affix yourself.
 
 ![image](https://github.com/josdemmers/Diablo4Companion/assets/8627157/85c823c2-cbbf-46da-b734-678c86e728b2)
 
