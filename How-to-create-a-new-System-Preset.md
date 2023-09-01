@@ -8,9 +8,9 @@ Follow the steps on this page to create your own.
 To keep all system presets organized the folder name should contain the resolution and relevant in-game settings, including the language.
 For example:
 ```
-3840x2160_HLF_en : HDR Large Font, English
-2560x1400_SMF_en : SDR Medium Font, English
-1920x1080_HSF_en : HDR Small Font, English
+2160p_HLF_en : HDR Large Font, English
+1400p_SMF_en : SDR Medium Font, English
+1080p_HSF_en : HDR Small Font, English
 ```
 
 ### Languages
@@ -34,7 +34,7 @@ For example:
 
 ## Folder structure
 
-See [2560x1440_SMF_en](https://github.com/josdemmers/Diablo4Companion/tree/master/downloads/systempresets/images/2560x1440_SMF_en) for an example:
+See [1440p_SMF_en](https://github.com/josdemmers/Diablo4Companion/tree/master/downloads/systempresets/images/1440p_SMF_en) for an example:
 
 ```
 \---D4Companion:.
