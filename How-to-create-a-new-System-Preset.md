@@ -34,14 +34,20 @@ For example:
 
 ## Folder structure
 
-See [1440p_SMF_en](https://github.com/josdemmers/Diablo4Companion/tree/master/downloads/systempresets/images/1440p_SMF_en) for an example:
+See [1440p_SMF_en](https://github.com/josdemmers/Diablo4Companion/tree/master/downloads/systempresets-v2/images/1440p_SMF_en) for an example:
 
 ```
 \---D4Companion:.
     \---Affixes
-        |
+        \---Equipment
+            |
+        \---Sigils
+            |
     \---Aspects
-        |
+        \---CagedHearts
+            |
+        \---Equipment
+            |
     \---Tooltips
         |    tooltip_all.png
         |
@@ -56,11 +62,13 @@ See [1440p_SMF_en](https://github.com/josdemmers/Diablo4Companion/tree/master/do
         |    ranged_*.png
         |    ring_*.png
         |    sigil_all.png
-        |    weapon_*.png
+        |    weapon_all.png
         |
     |   dot-affixes_1.png
     |   dot-affixes_2.png
     |   dot-aspects_1.png
+    |   dot-aspects_2.png
+    |   dot-aspects_3.png
 ```
 
 ### Affixes
@@ -80,7 +88,7 @@ Make sure to use the file names as shown in the example.
 
 ### Types
 
-This folder contains all the item types. When using the `Lite mode` you only need the `weapon_all.png` image instead of a specific image for each weapon type. `Lite mode` will look for all items containing `Damage Per Second`.
+This folder contains all the item types. For mainhand weapons you only need the `weapon_all.png` image. However, ranged, offhand, and shield require their own images.
 Make sure to use the file names as shown in the example.
 
 ## Capture images
