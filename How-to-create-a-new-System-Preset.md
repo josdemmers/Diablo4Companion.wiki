@@ -1,7 +1,7 @@
 The settings menu allows you to switch between `System presets` matching your resolution.
 Follow the steps on this page to create your own.
 
-<img src="https://github.com/josdemmers/Diablo4Companion/blob/master/readme/readme-usage-003.png" height="300">
+<img src="https://github.com/josdemmers/Diablo4Companion/blob/master/readme/readme-004.png" height="300">
 
 ## Naming convention
 
