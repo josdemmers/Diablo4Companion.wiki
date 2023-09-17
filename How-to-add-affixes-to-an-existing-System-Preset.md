@@ -13,6 +13,10 @@ Make sure you place it in the correct subfolder. There is one for equipment and 
 
 ![image](https://github.com/josdemmers/Diablo4Companion/assets/8627157/aae5ccc1-51c4-412c-8db5-2090bbaaf032)
 
+This is similar for the aspects. There you have one for CagedHearts and equipment.
+
+![image](https://github.com/josdemmers/Diablo4Companion/assets/8627157/6d45e435-a44b-463e-a835-5bdfe6b3e562)
+
 The easiest way to add new Affixes is by pressing `Shift+Windows+S`. Then you can use the snipping tool to capture the affix and save it in the Affixes folder.
 
 ## Sharing
