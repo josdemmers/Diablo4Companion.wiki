@@ -1,0 +1,27 @@
+# Mapping an affix with an image
+
+Go to affixes and select the config icon of the affix you want to map with an image.
+
+![image](https://github.com/josdemmers/Diablo4Companion/assets/8627157/8bc1ae62-7143-4964-8b15-bc14506aa30c)
+
+A new window opens that shows all available images from your `\Affixes\Equipment\` folder.
+
+<img src="https://github.com/josdemmers/Diablo4Companion/assets/8627157/c128986d-1e14-4b82-b243-bd6972dcccd9" height="300">
+
+Use the `+` icon to add an image and the `-` icon to remove an image from the mapping.
+For most affixes you only need to add one image. See the next section on how to handle multiline affixes.
+
+## Multiline affixes
+
+When an affix has multiple lines you could need more than one image. For example with the `Damage Reduction from Close Enemies` affix.
+
+<img src="https://github.com/josdemmers/Diablo4Companion/assets/8627157/b512b004-9d3c-4312-9144-9073a0a89e4c" height="300">
+
+You can create two images for this affix, `damage reduction` and `close` and add them both to the mapping.
+
+<img src="https://github.com/josdemmers/Diablo4Companion/assets/8627157/f5e192a4-6163-4142-9bff-edb0421c4bdc" height="300">
+
+
+
+
+
