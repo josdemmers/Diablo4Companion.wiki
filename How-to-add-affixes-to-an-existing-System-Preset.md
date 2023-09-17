@@ -11,7 +11,7 @@ The app will use any affix you place in the `Affixes` folder.
 
 Make sure you place it in the correct subfolder. There is one for equipment and one for sigils.
 
-![image](https://github.com/josdemmers/Diablo4Companion/assets/8627157/cf389a5c-fb2a-426e-9d5b-2fe6efd5855f)
+![image](https://github.com/josdemmers/Diablo4Companion/assets/8627157/aae5ccc1-51c4-412c-8db5-2090bbaaf032)
 
 The easiest way to add new Affixes is by pressing `Shift+Windows+S`. Then you can use the snipping tool to capture the affix and save it in the Affixes folder.
 
