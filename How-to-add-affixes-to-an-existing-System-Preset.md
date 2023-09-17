@@ -26,5 +26,5 @@ You can share your added affixes with others by sending me a zip file containing
 * Or post the zip file on [Discord](https://discord.gg/NTZu8Px).
 
 Another option is to create a pull request. This requires the following steps:
-1. Add your images in: [./Diablo4Companion/tree/master/downloads/systempresets-v2/images](https://github.com/josdemmers/Diablo4Companion/tree/master/downloads/systempresets-v2/images)
-2. Update the zip file in: [https://github.com/josdemmers/Diablo4Companion/tree/master/downloads/systempresets-v2](./Diablo4Companion/tree/master/downloads/systempresets-v2) 
+1. Add your images in: [tree/master/downloads/systempresets-v2/images](https://github.com/josdemmers/Diablo4Companion/tree/master/downloads/systempresets-v2/images)
+2. Update the zip file in: [tree/master/downloads/systempresets-v2](https://github.com/josdemmers/Diablo4Companion/tree/master/downloads/systempresets-v2)
