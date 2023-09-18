@@ -1,4 +1,4 @@
-# Mapping an affix with an image
+# How to map an affix with an image
 
 Go to affixes and select the config icon of the affix you want to map with an image.
 
