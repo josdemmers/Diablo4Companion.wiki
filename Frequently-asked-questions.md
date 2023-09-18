@@ -21,6 +21,10 @@ You can create two images for this affix, `damage reduction` and `close` and add
 
 <img src="https://github.com/josdemmers/Diablo4Companion/assets/8627157/f5e192a4-6163-4142-9bff-edb0421c4bdc" height="300">
 
+# How to ignore similar affixes
+
+todo
+
 
 
 
