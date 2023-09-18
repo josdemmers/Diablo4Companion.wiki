@@ -1,3 +1,15 @@
+# How to ignore similar affixes
+
+Affixes similar to e.g. `Damage reduction` will be detected as well if you only add `Damage reduction`.
+This can happen with:
+* Damage Reduction from Distant Enemies
+* Damage Reduction from Close Enemies
+* Damage Reduction from Elites
+* Damage Reduction while Fortified
+* Etc.
+
+To prevent this add the similar affixes you don't want as well and change their color to `red`.
+
 # How to map an affix with an image
 
 Go to affixes and select the config icon of the affix you want to map with an image.
@@ -21,9 +33,7 @@ You can create two images for this affix, `damage reduction` and `close` and add
 
 <img src="https://github.com/josdemmers/Diablo4Companion/assets/8627157/f5e192a4-6163-4142-9bff-edb0421c4bdc" height="300">
 
-# How to ignore similar affixes
 
-todo
 
 
 
