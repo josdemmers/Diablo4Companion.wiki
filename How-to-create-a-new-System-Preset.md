@@ -29,7 +29,7 @@ For example:
 | Polish | pl  |
 | Russian | ru  |
 | Spanish (EU) | es-ES |
-| Spanish (AL) | es-US |
+| Spanish (LA) | es-US |
 | Turkish | tr  |
 
 ## Folder structure
