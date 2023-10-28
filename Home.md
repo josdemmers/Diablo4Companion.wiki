@@ -13,3 +13,4 @@ Welcome to the Diablo4Companion wiki!
 
 - [How to ignore similar affixes](https://github.com/josdemmers/Diablo4Companion/wiki/Frequently-asked-questions#how-to-ignore-similar-affixes)
 - [How to map an affix with an image](https://github.com/josdemmers/Diablo4Companion/wiki/Frequently-asked-questions#how-to-map-an-affix-with-an-image)
+- [Missing dll exception from Emgu.CV.CvInvoke](https://github.com/josdemmers/Diablo4Companion/wiki/Frequently-asked-questions#missing-dll-exception-from-emgucvcvinvoke)
