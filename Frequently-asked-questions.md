@@ -33,6 +33,15 @@ You can create two images for this affix, `damage reduction` and `close` and add
 
 <img src="https://github.com/josdemmers/Diablo4Companion/assets/8627157/f5e192a4-6163-4142-9bff-edb0421c4bdc" height="300">
 
+# Missing dll exception from Emgu.CV.CvInvoke
+
+`System.TypeInitializationException: The type initializer for 'Emgu.CV.CvInvoke' threw an exception.
+ ---> System.DllNotFoundException: Dll was not found.`
+
+Emgu.CV has a dependency on `cvextern`, which requires multiple dlls from the Windows `Media Feature Pack`.
+This is not installed by default for Windows version `Windows Pro N`.
+The exception can be solved by installing this `Media Feature Pack`.
+
 
 
 
