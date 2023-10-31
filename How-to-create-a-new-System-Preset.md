@@ -103,7 +103,7 @@ You can easily capture the required images by pressing `Shift + Windows Key + S`
 4. Save the enchanted affix location as `dot-affixes_2.png`.
 5. Save all the affixes in the `Affixes` folder.
 6. Save the aspect location as `dot-aspects_1.png`.
-7. Save all the aspects in the `Aspects` folder. You have two options here. You can use a unique part of the item name, e.g. `Ursine`, or you can use a part of the aspect description.
+7. Save all the aspects in the `Aspects` folder. You need to use a unique (multiple) part(s) of the aspect description.
 8. Save the `Shift` image as `tooltip_all.png` in the `Tooltips` folder.
 
 ## Testing
