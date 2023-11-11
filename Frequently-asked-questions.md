@@ -8,7 +8,12 @@ This can happen with:
 * Damage Reduction while Fortified
 * Etc.
 
-To prevent this add the similar affixes you don't want as well and change their color to `red`.
+Example mapping:
+
+![image](https://github.com/josdemmers/Diablo4Companion/assets/8627157/f3494370-13bd-44f5-90c9-3e1208beb543)
+![image](https://github.com/josdemmers/Diablo4Companion/assets/8627157/63dab4e8-bc07-48a4-a2a3-058ec20e915b)
+
+To prevent this add both affixes and change the affix you don't want to `red`.
 
 # How to map an affix with an image
 
