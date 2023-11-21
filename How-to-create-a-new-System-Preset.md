@@ -85,8 +85,8 @@ File names do not matter.
 
 This folder contains images to recognize the item tooltip.
 Make sure to use the file names as shown in the example.
-For keyboard/mouse: `tooltip_kb_all.png`
-For game controller: `tooltip_gc_*`. e.g. 'tooltip_gc_square.png' or `tooltip_gc_x.png`
+- For keyboard/mouse: `tooltip_kb_all.png`
+- For game controllers: `tooltip_gc_*`. e.g. 'tooltip_gc_square.png' or `tooltip_gc_x.png`
 
 ### Types
 
