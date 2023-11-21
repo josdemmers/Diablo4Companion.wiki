@@ -49,7 +49,7 @@ See [1440p_SMF_en](https://github.com/josdemmers/Diablo4Companion/tree/master/do
         \---Equipment
             |
     \---Tooltips
-        |    tooltip_all.png
+        |    tooltip_kb_all.png
         |
     \---Types
         |    amulet_*.png
@@ -83,8 +83,10 @@ File names do not matter.
 
 ### Tooltips
 
-This folder contains the equip and unequip images.
+This folder contains images to recognize the item tooltip.
 Make sure to use the file names as shown in the example.
+For keyboard/mouse: `tooltip_kb_all.png`
+For game controller: `tooltip_gc_*`. e.g. 'tooltip_gc_square.png' or `tooltip_gc_x.png`
 
 ### Types
 
