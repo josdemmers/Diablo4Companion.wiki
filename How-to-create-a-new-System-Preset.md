@@ -110,7 +110,7 @@ You can easily capture the required images by pressing `Shift + Windows Key + S`
 
 ## Testing
 
-Start by creating the tooltip image `tooltip_all.png` and save it in your `Tooltips` folder.
+Start by creating the tooltip image `tooltip__kb_all.png` and save it in your `Tooltips` folder.
 * Now start the app, go to `Settings`, and choose your `System preset`.
 * Go to `Affixes` and enable the `Affix Overlay`.
 * Go to `Debug` and check if the tooltip is detected. You should see a red rectangle like in the image below.
