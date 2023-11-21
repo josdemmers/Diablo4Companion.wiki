@@ -1,3 +1,13 @@
+# How to enable controller support
+
+Go to settings and turn on `Controller Mode`.
+
+<img src="https://github.com/josdemmers/Diablo4Companion/assets/8627157/385a61ab-fb31-485b-83cf-86d02d352350" height="300">
+
+Press the configuration icon add the icon(s) matching your controller.
+
+<img src="https://github.com/josdemmers/Diablo4Companion/assets/8627157/9bc013f7-d385-4f2c-a235-08eaa644901b" height="300">
+
 # How to ignore similar affixes
 
 Affixes similar to e.g. `Damage reduction` will be detected as well if you only add `Damage reduction`.
