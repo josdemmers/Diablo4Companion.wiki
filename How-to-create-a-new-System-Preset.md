@@ -53,6 +53,7 @@ See [1440p_SMF_en](https://github.com/josdemmers/Diablo4Companion/tree/master/do
         |
     \---Types
         |    amulet_*.png
+        |    aspect_all.png
         |    boots_*.png
         |    chest_*.png
         |    gloves_*.png
