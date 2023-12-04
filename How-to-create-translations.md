@@ -22,7 +22,7 @@ Go to https://github.com/HakanL/resxtranslator/releases, download and extract th
 ![image](https://github.com/josdemmers/Diablo4Companion/assets/8627157/fb25880f-3729-4068-a412-b8b2f22a02d4)
 
 - Select the resource file and start translating.
-- Let me know on GitHub or Discord when you language is not available and I'll add it.
+- Language missing? Select `Languages` -> `Add new Language` -> `More Languages...` to add a new language.
 
 ![image](https://github.com/josdemmers/Diablo4Companion/assets/8627157/f683acde-aa6c-446f-9267-6d6f055a38be)
 
