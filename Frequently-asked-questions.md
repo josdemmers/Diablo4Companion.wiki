@@ -57,6 +57,11 @@ Emgu.CV has a dependency on `cvextern`, which requires multiple dlls from the Wi
 This is not installed by default for Windows version `Windows Pro N`.
 The exception can be solved by installing this `Media Feature Pack`.
 
+# Missing overlay app icon in the top left corner
+
+When the overlay is turned on and Diablo IV is running but you still don't see the overlay icon in the top left corner it is probably blocked by security software. The following software is known to cause problems:
+- Riot Vanguard
+
 
 
 
