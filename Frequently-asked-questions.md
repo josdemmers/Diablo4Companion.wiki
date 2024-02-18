@@ -57,6 +57,24 @@ Emgu.CV has a dependency on `cvextern`, which requires multiple dlls from the Wi
 This is not installed by default for Windows version `Windows Pro N`.
 The exception can be solved by installing this `Media Feature Pack`.
 
+# Missing green/red dots even when overlay app icon is visible
+
+This is often caused by a configuration issue, either ingame or your windows settings.
+First make sure the system preset you selected matches your ingame settings.
+
+<img src="https://github.com/josdemmers/Diablo4Companion/assets/8627157/63be95e9-a95c-4b60-bda8-919f74ced8bd" height="200">
+
+- Resolution
+- Font size
+- SDR or HDR
+- Language
+
+The Diablo4Companion settings for the tooltip width and the brightness threshold can be changed at the debug window.
+
+Finally check if your ingame brightness settings match the defaults. Should be close to this:
+
+<img src="https://github.com/josdemmers/Diablo4Companion/assets/8627157/e3a93234-93f0-4f33-a9fd-d27feefdcb97" height="200">
+
 # Missing overlay app icon in the top left corner
 
 When the overlay is turned on and Diablo IV is running but you still don't see the overlay icon in the top left corner it is probably blocked by security software. The following software is known to cause problems:
