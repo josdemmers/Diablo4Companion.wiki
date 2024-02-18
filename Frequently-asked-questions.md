@@ -59,7 +59,7 @@ The exception can be solved by installing this `Media Feature Pack`.
 
 # Missing green/red dots even when overlay app icon is visible
 
-This is often caused by a configuration issue, either ingame or your windows settings.
+This is often caused by a configuration issue, either ingame or your windows settings. It's also possible the system preset is out-of-date. Press the update/download button to make sure you have the latest.
 First make sure the system preset you selected matches your ingame settings.
 
 <img src="https://github.com/josdemmers/Diablo4Companion/assets/8627157/63be95e9-a95c-4b60-bda8-919f74ced8bd" height="200">
