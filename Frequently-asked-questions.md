@@ -48,6 +48,11 @@ You can create two images for this affix, `damage reduction` and `close` and add
 
 <img src="https://github.com/josdemmers/Diablo4Companion/assets/8627157/f5e192a4-6163-4142-9bff-edb0421c4bdc" height="300">
 
+# Micro stutters with High-End PC and g-sync
+
+If you experience micro stutters on a high-end PC check if you have g-sync enabled.
+The Diablo IV Companion App is not compatible with g-sync. So far the only workaround is to turn this feature off.
+
 # Missing dll exception from Emgu.CV.CvInvoke
 
 `System.TypeInitializationException: The type initializer for 'Emgu.CV.CvInvoke' threw an exception.
