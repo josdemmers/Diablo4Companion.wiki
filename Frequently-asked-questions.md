@@ -1,0 +1,48 @@
+# How to enable controller support
+
+Go to settings and turn on `Controller Mode`.
+
+<img src="https://github.com/josdemmers/Diablo4Companion/assets/8627157/385a61ab-fb31-485b-83cf-86d02d352350" height="300">
+
+Press the configuration icon add the icon(s) matching your controller.
+
+<img src="https://github.com/josdemmers/Diablo4Companion/assets/8627157/9bc013f7-d385-4f2c-a235-08eaa644901b" height="300">
+
+# Micro stutters with High-End PC and g-sync
+
+If you experience micro stutters on a high-end PC check if you have g-sync enabled.
+The Diablo IV Companion App is not compatible with g-sync. So far the only workaround is to turn this feature off.
+
+# Missing dll exception from Emgu.CV.CvInvoke
+
+`System.TypeInitializationException: The type initializer for 'Emgu.CV.CvInvoke' threw an exception.
+ ---> System.DllNotFoundException: Dll was not found.`
+
+Emgu.CV has a dependency on `cvextern`, which requires multiple dlls from the Windows `Media Feature Pack`.
+This is not installed by default for Windows version `Windows Pro N`.
+The exception can be solved by installing this `Media Feature Pack`.
+
+# Missing green/red dots even when overlay app icon is visible
+
+This is often caused by a configuration issue, either ingame or your windows settings. 
+It's also possible the system preset is out-of-date. Press the update/download button to make sure you have the latest.
+
+To solve possible configuration issues, make sure the system preset you selected matches your ingame settings.
+
+<img src="https://github.com/josdemmers/Diablo4Companion/assets/8627157/63be95e9-a95c-4b60-bda8-919f74ced8bd" height="200">
+
+- Resolution
+- Font size
+- SDR or HDR
+- Language
+
+The Diablo4Companion settings for the tooltip width and the brightness threshold can be changed at the debug window.
+
+Finally check if your ingame brightness settings match the defaults. Should be close to this:
+
+<img src="https://github.com/josdemmers/Diablo4Companion/assets/8627157/e3a93234-93f0-4f33-a9fd-d27feefdcb97" height="200">
+
+# Missing overlay app icon in the top left corner
+
+When the overlay is turned on and Diablo IV is running but you still don't see the overlay icon in the top left corner it is probably blocked by security software. The following software is known to cause problems:
+- Riot Vanguard
