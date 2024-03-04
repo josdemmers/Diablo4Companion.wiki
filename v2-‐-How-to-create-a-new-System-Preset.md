@@ -1,3 +1,6 @@
+> [!CAUTION]
+> This is the old wiki entry for the v2 release.
+
 The settings menu allows you to switch between `System presets` matching your resolution.
 Follow the steps on this page to create your own.
 
