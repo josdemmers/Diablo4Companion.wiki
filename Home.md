@@ -6,7 +6,6 @@ Welcome to the Diablo4Companion wiki!
 
 ### Guides
 
-- [How to add affixes to an existing System Preset](https://github.com/josdemmers/Diablo4Companion/wiki/How-to-add-affixes-to-an-existing-System-Preset)
 - [How to create a new System Preset](https://github.com/josdemmers/Diablo4Companion/wiki/How-to-create-a-new-System-Preset)
 - [How to create translations](https://github.com/josdemmers/Diablo4Companion/wiki/How-to-create-translations)
 - [How to import and export builds](https://github.com/josdemmers/Diablo4Companion/wiki/How-to-import-and-export-builds)
