@@ -13,6 +13,7 @@ Welcome to the Diablo4Companion wiki!
 ### Frequently asked questions
 
 - [How to enable controller support](https://github.com/josdemmers/Diablo4Companion/wiki/Frequently-asked-questions#how-to-enable-controller-support)
+- [How to update from v2 to v3](https://github.com/josdemmers/Diablo4Companion/wiki/Frequently-asked-questions#how-to-update-from-v2-to-v3)
 - [Micro stutters with high-end PC and g-sync](https://github.com/josdemmers/Diablo4Companion/wiki/Frequently-asked-questions#micro-stutters-with-high-end-pc-and-g-sync)
 - [Missing dll exception from Emgu.CV.CvInvoke](https://github.com/josdemmers/Diablo4Companion/wiki/Frequently-asked-questions#missing-dll-exception-from-emgucvcvinvoke)
 - [Missing green/red dots even when overlay app icon is visible](https://github.com/josdemmers/Diablo4Companion/wiki/Frequently-asked-questions#missing-greenred-dots-even-when-overlay-app-icon-is-visible)
