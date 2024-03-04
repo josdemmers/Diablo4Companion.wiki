@@ -4,7 +4,7 @@
 The settings menu allows you to switch between `System presets` matching your resolution.
 Follow the steps on this page to create your own.
 
-<img src="https://github.com/josdemmers/Diablo4Companion/blob/master/readme/readme-004.png" height="300">
+<img src="https://github.com/josdemmers/Diablo4Companion/blob/template-matching/readme/readme-004.png" height="300">
 
 ## Naming convention
 
@@ -101,7 +101,7 @@ Make sure to use the file names as shown in the example.
 
 You can easily capture the required images by pressing `Shift + Windows Key + S`. Then use the snipping tool to draw a rectangle around the part you want to capture.
 
-<img src="https://github.com/josdemmers/Diablo4Companion/blob/master/readme/wiki-systempreset-001.png" height="400">
+<img src="https://github.com/josdemmers/Diablo4Companion/blob/template-matching/readme/wiki-systempreset-001.png" height="400">
 
 1. Save the item types in the `Types` folder. This is not needed for your mainhand weapons, those use the 'Damage per second' image.
 2. Needed to detect all weapons. Name this one `weapon_all.png` and save it in the `Types` folder. 
@@ -119,7 +119,7 @@ Start by creating the tooltip image `tooltip_kb_all.png` and save it in your `To
 * Go to `Affixes` and enable the `Affix Overlay`.
 * Go to `Debug` and check if the tooltip is detected. You should see a red rectangle like in the image below.
 
-<img src="https://github.com/josdemmers/Diablo4Companion/blob/master/readme/wiki-systempreset-002.png" height="400">
+<img src="https://github.com/josdemmers/Diablo4Companion/blob/template-matching/readme/wiki-systempreset-002.png" height="400">
 
 If the width does not match the tooltip you can adjust it using the `Tooltip width` setting.
 
@@ -141,6 +141,6 @@ Another option is to create a pull request. This requires the following steps:
 * FileName: Name of the zip file.
 * Resolution: In-game setting.
 * Config: In-game setting.
-* Language: In-game setting. (See [languages](https://github.com/josdemmers/Diablo4Companion/wiki/How-to-create-a-new-System-Preset#languages))
+* Language: In-game setting. (See [languages](https://github.com/josdemmers/Diablo4Companion/wiki/v2-%E2%80%90-How-to-create-a-new-System-Preset#languages))
 * TooltipWidth: App setting. (See debug)
 * BrightnessThreshold: App setting. (See debug)
