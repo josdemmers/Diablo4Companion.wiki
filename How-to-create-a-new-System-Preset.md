@@ -34,21 +34,13 @@ For example:
 
 ## Folder structure
 
-See [1440p_SMF_en](https://github.com/josdemmers/Diablo4Companion/tree/master/downloads/systempresets-v2/images/1440p_SMF_en) for an example:
+See [1440p_SMF_en](https://github.com/josdemmers/Diablo4Companion/tree/master/downloads/systempresets-v3/images/1440p_SMF_en) for an example:
 
 ```
 \---D4Companion:.
-    \---Affixes
-        \---Equipment
-            |
-        \---Sigils
-            |
-    \---Aspects
-        \---CagedHearts
-            |
-        \---Equipment
-            |
     \---Tooltips
+        |    tooltip_gc_square.png (optional)
+        |    tooltip_gc_x.png (optional)
         |    tooltip_kb_all.png
         |
     \---Types
@@ -65,23 +57,14 @@ See [1440p_SMF_en](https://github.com/josdemmers/Diablo4Companion/tree/master/do
         |    sigil_all.png
         |    weapon_all.png
         |
-    |   dot-affixes_1.png
-    |   dot-affixes_2.png
-    |   dot-aspects_1.png
-    |   dot-aspects_2.png
-    |   dot-aspects_3.png
+    |   dot-affixes_normal.png
+    |   dot-affixes_reroll.png
+    |   dot-aspects_legendary.png
+    |   dot-aspects_unique.png
+    |   dot-socket_1.png
+    |   dot-socket_1_mask.png
+    |   dot-splitter_1.png
 ```
-
-### Affixes
-
-In this folder you save all the affixes you want to detect.
-File names do not matter.
-
-### Aspects
-
-In this folder you save all the aspects you want to detect.
-File names do not matter.
-
 ### Tooltips
 
 This folder contains images to recognize the item tooltip.
@@ -102,12 +85,10 @@ You can easily capture the required images by pressing `Shift + Windows Key + S`
 
 1. Save the item types in the `Types` folder. This is not needed for your mainhand weapons, those use the 'Damage per second' image.
 2. Needed to detect all weapons. Name this one `weapon_all.png` and save it in the `Types` folder. 
-3. Save the affix location as `dot-affixes_1.png`.
-4. Save the enchanted affix location as `dot-affixes_2.png`.
-5. Save all the affixes in the `Affixes` folder.
-6. Save the aspect location as `dot-aspects_1.png`.
-7. Save all the aspects in the `Aspects` folder. You need to use a unique part of the aspect description. You can also a multiple small parts of the aspect description.
-8. Save the `Shift` image as `tooltip_all.png` in the `Tooltips` folder.
+3. Save the affix location as `dot-affixes_normal.png`.
+4. Save the enchanted affix location as `dot-affixes_reroll.png`.
+5. Save the aspect location as `dot-aspects_legendary.png` and for unique items as `dot-aspects_unique.png`.
+6. Save the `Shift` image as `tooltip_kb_all.png` in the `Tooltips` folder.
 
 ## Testing
 
@@ -129,9 +110,9 @@ You can share your created preset with others by sending me zip file containing 
 * Or post the zip file on Discord.
 
 Another option is to create a pull request. This requires the following steps:
-1. Add your images in: [tree/master/downloads/systempresets-v2/images](https://github.com/josdemmers/Diablo4Companion/tree/master/downloads/systempresets-v2/images)
-2. Add your zip file in: [tree/master/downloads/systempresets-v2](https://github.com/josdemmers/Diablo4Companion/tree/master/downloads/systempresets-v2)
-3. Update [blob/master/downloads/systempresets-v2/systempresets.json](https://github.com/josdemmers/Diablo4Companion/blob/master/downloads/systempresets-v2/systempresets.json)
+1. Add your images in: [tree/master/downloads/systempresets-v3/images](https://github.com/josdemmers/Diablo4Companion/tree/master/downloads/systempresets-v3/images)
+2. Add your zip file in: [tree/master/downloads/systempresets-v3](https://github.com/josdemmers/Diablo4Companion/tree/master/downloads/systempresets-v3)
+3. Update [blob/master/downloads/systempresets-v3/systempresets.json](https://github.com/josdemmers/Diablo4Companion/blob/master/downloads/systempresets-v3/systempresets.json)
 
 ### systempresets.json
 
@@ -141,3 +122,7 @@ Another option is to create a pull request. This requires the following steps:
 * Language: In-game setting. (See [languages](https://github.com/josdemmers/Diablo4Companion/wiki/How-to-create-a-new-System-Preset#languages))
 * TooltipWidth: App setting. (See debug)
 * BrightnessThreshold: App setting. (See debug)
+* Affix Area Height Offset (Top): App setting. (See debug)
+* Affix Area Height Offset (Bottom): App setting. (See debug)
+* Affix/Aspect Area Width Offset: App setting. (See debug)
+* Aspect Area Height Offset (Top): App setting. (See debug)
