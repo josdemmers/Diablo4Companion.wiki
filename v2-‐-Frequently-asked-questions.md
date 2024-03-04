@@ -1,3 +1,6 @@
+> [!CAUTION]
+> This is the old wiki entry for the v2 release.
+
 # How to enable controller support
 
 Go to settings and turn on `Controller Mode`.
