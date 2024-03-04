@@ -1,3 +1,6 @@
+> [!CAUTION]
+> This is the old wiki entry for the v2 release.
+
 The app works by using image recognition. Meaning you need an image for each affix you want to detect.
 The available system presets already contain a lot of affixes but not all. You can however add any missing affix yourself.
 
