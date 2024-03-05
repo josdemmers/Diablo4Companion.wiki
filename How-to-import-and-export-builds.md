@@ -2,16 +2,19 @@ It's possible to import/export local builds to share with others, but also to im
 
 ## Import
 
-Clicking the import button allows you to import local builds or builds from Maxroll.gg. 
+Clicking the import button allows you to:
+- Import local builds.
+- Merge builds into one.
+- Import builds from Maxroll.gg.
+- Import builds from D4Builds.gg.
 
 ![image](https://github.com/josdemmers/Diablo4Companion/assets/8627157/3c6cf23e-ca01-4aa7-99bb-e7abc3e51b14)
 
-Clicking the import button opens the following screen where you can either import a local build or one of the builds available at Maxroll.gg.
+Clicking the import button opens the following screen where you can switch between the different import methods.
 
-![image](https://github.com/josdemmers/Diablo4Companion/assets/8627157/5ccbc3a6-5ad1-46c3-975f-1751522a5347)
-![image](https://github.com/josdemmers/Diablo4Companion/assets/8627157/760b53f2-7932-4ed2-afd8-8155bb8d5186)
+![image](https://github.com/josdemmers/Diablo4Companion/assets/8627157/1866ad06-81b1-4928-ba6a-7852b3743c88)
 
-Instructions:
+Instructions (Maxroll):
 - Go to https://maxroll.gg/d4/build-guides to find your build guide.
 - Go to the D4 Planner and copy the build id.
 - Copy the build id in the app and click the add button.
@@ -20,6 +23,12 @@ Instructions:
 Instructions video (By Steph):
 
 https://github.com/josdemmers/Diablo4Companion/assets/8627157/4eb35440-cf8b-4027-b76a-74af1db6b5c3
+
+Instructions (D4Builds):
+- Go to https://d4builds.gg/ to find your build guide.
+- View the full build and copy the build id.
+- Copy the build id in the app and click the add button.
+- Select your desired build to add it to Diablo4Companion.
 
 ## Export
 
