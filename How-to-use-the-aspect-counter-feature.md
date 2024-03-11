@@ -8,7 +8,7 @@ Next configure the Hotkeys under `Manage Hotkeys`.
 <img src="https://github.com/josdemmers/Diablo4Companion/assets/8627157/56142572-cb2a-4f5d-9de8-622028bc1824" height="300">
 
 * Aspect Counter (+): Increase the current aspect by one.
-  * The default Hotkey is `CTRL` + `=`
+  * The default Hotkey is `CTRL` + `+`
 * Aspect Counter (-): Decrease the current aspect by one.
   * The default Hotkey is `CTRL` + `-`
 * Aspect Counter (reset): Reset the current aspect count to zero.
