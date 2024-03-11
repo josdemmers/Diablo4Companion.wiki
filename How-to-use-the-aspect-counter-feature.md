@@ -16,7 +16,7 @@ Next configure the Hotkeys under `Manage Hotkeys`.
 
 ![image](https://github.com/josdemmers/Diablo4Companion/assets/8627157/816468f2-632b-4719-acb4-76422c037a77)
 
-The update the aspect count hover your mouse over an item with an aspect and press the Hotkey.
+To update the aspect count hover your mouse over an item with an aspect and press the Hotkey.
 
 
 
