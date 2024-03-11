@@ -9,6 +9,7 @@ Welcome to the Diablo4Companion wiki!
 - [How to create a new System Preset](https://github.com/josdemmers/Diablo4Companion/wiki/How-to-create-a-new-System-Preset)
 - [How to create translations](https://github.com/josdemmers/Diablo4Companion/wiki/How-to-create-translations)
 - [How to import and export builds](https://github.com/josdemmers/Diablo4Companion/wiki/How-to-import-and-export-builds)
+- [How to use the aspect counter feature](https://github.com/josdemmers/Diablo4Companion/wiki/How-to-use-the-aspect-counter-feature)
 
 ### Frequently asked questions
 
