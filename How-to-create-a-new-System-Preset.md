@@ -92,6 +92,21 @@ You can easily capture the required images by pressing `Shift + Windows Key + S`
 7. Save the splitter location as `dot-splitter_1.png`.
 8. Save the `Shift` image as `tooltip_kb_all.png` in the `Tooltips` folder.
 
+### Socket images
+
+To be able to detect sockets two images are required. The first one from an empty socket (`dot-socket_1.png`). The second one is a mask (`dot-socket_1_mask.png`). The mask is used so we can ignore socketed gems.
+
+<img src="https://github.com/josdemmers/Diablo4Companion/assets/8627157/5b91efb1-f685-4ff2-afd7-7c167c7cf17e" height="75">
+<img src="https://github.com/josdemmers/Diablo4Companion/assets/8627157/65389375-f31f-4fd5-92ff-0c20b98ba178" height="75">
+<img src="https://github.com/josdemmers/Diablo4Companion/assets/8627157/94b14389-fedb-4a40-bdbb-c97fbef1dffb" height="75">
+
+1. This is the empty socket image. Name this one `dot-socket_1.png`.
+2. This is an example on how to create the mask image. Open the `dot-socket_1.png`and edit it in for example [Gimp](https://www.gimp.org/). Select a rectangle as shown in the example so that only the corners are outside. Now make everything inside the rectangle white and the outside black. Save this new image as `dot-socket_1_mask.png`.
+3. This is the resulting `dot-socket_1_mask.png` image.
+
+
+
+
 ## Testing
 
 Start by creating the tooltip image `tooltip_kb_all.png` and save it in your `Tooltips` folder.
