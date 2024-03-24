@@ -64,6 +64,7 @@ See [1440p_SMF_en](https://github.com/josdemmers/Diablo4Companion/tree/master/do
     |   dot-socket_1.png
     |   dot-socket_1_mask.png
     |   dot-splitter_1.png
+    |   dot-splitter_top_1.png
 ```
 ### Tooltips
 
@@ -89,7 +90,7 @@ You can easily capture the required images by pressing `Shift + Windows Key + S`
 4. Save the enchanted affix location as `dot-affixes_reroll.png`.
 5. Save the aspect location as `dot-aspects_legendary.png` and for unique items as `dot-aspects_unique.png`.
 6. Save the socket location as `dot-socket_1.png` and `dot-socket_1_mask.png`.
-7. Save the splitter location as `dot-splitter_1.png`.
+7. Save the splitter location as `dot-splitter_1.png` and `dot-splitter_top_1.png`.
 8. Save the `Shift` image as `tooltip_kb_all.png` in the `Tooltips` folder.
 
 ### Socket images
