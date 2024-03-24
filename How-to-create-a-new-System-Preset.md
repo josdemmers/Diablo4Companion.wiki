@@ -42,21 +42,6 @@ See [1440p_SMF_en](https://github.com/josdemmers/Diablo4Companion/tree/master/do
         |    tooltip_gc_square.png (optional)
         |    tooltip_gc_x.png (optional)
         |    tooltip_kb_all.png
-        |
-    \---Types
-        |    amulet_*.png
-        |    aspect_all.png
-        |    boots_*.png
-        |    chest_*.png
-        |    gloves_*.png
-        |    helm_*.png
-        |    offhand_*.png
-        |    pants_*.png
-        |    ranged_*.png
-        |    ring_*.png
-        |    sigil_all.png
-        |    weapon_all.png
-        |
     |   dot-affixes_normal.png
     |   dot-affixes_reroll.png
     |   dot-aspects_legendary.png
@@ -73,25 +58,19 @@ Make sure to use the file names as shown in the example.
 - For keyboard/mouse: `tooltip_kb_all.png`
 - For game controllers: `tooltip_gc_*`. e.g. 'tooltip_gc_square.png' or `tooltip_gc_x.png`
 
-### Types
-
-This folder contains all the item types. For mainhand weapons you only need the `weapon_all.png` image. However, ranged, offhand, and shield require their own images.
-Make sure to use the file names as shown in the example.
-
 ## Capture images
 
 You can easily capture the required images by pressing `Shift + Windows Key + S`. Then use the snipping tool to draw a rectangle around the part you want to capture.
 
 <img src="https://github.com/josdemmers/Diablo4Companion/blob/master/readme/wiki-systempreset-001.png" height="400">
 
-1. Save the item types in the `Types` folder. This is not needed for your mainhand weapons, those use the 'Damage per second' image.
-2. Needed to detect all weapons. Name this one `weapon_all.png` and save it in the `Types` folder. 
-3. Save the affix location as `dot-affixes_normal.png`.
-4. Save the enchanted affix location as `dot-affixes_reroll.png`.
-5. Save the aspect location as `dot-aspects_legendary.png` and for unique items as `dot-aspects_unique.png`.
-6. Save the socket location as `dot-socket_1.png` and `dot-socket_1_mask.png`.
-7. Save the splitter location as `dot-splitter_1.png` and `dot-splitter_top_1.png`.
-8. Save the `Shift` image as `tooltip_kb_all.png` in the `Tooltips` folder.
+1. Save the affix location as `dot-affixes_normal.png`.
+2. Save the enchanted affix location as `dot-affixes_reroll.png`.
+3. Save the aspect location as `dot-aspects_legendary.png` and for unique items as `dot-aspects_unique.png`.
+4. Save the socket location as `dot-socket_1.png` and `dot-socket_1_mask.png`.
+5. Save the top splitter location as `dot-splitter_top_1.png`.
+6. Save the other splitter location as `dot-splitter_1.png`.
+7. Save the `Shift` image as `tooltip_kb_all.png` in the `Tooltips` folder.
 
 ### Socket images
 
@@ -104,9 +83,6 @@ To be able to detect sockets two images are required. The first one from an empt
 1. This is the empty socket image. Name this one `dot-socket_1.png`.
 2. This is an example on how to create the mask image. Open the `dot-socket_1.png`and edit it in for example [Gimp](https://www.gimp.org/). Select a rectangle as shown in the example so that only the corners are outside. Now make everything inside the rectangle white and the outside black. Save this new image as `dot-socket_1_mask.png`.
 3. This is the resulting `dot-socket_1_mask.png` image.
-
-
-
 
 ## Testing
 
