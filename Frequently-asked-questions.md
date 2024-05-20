@@ -47,9 +47,9 @@ To solve possible configuration issues, make sure the system preset you selected
 
 The Diablo4Companion settings for the tooltip width and the brightness threshold can be changed at the debug window.
 
-Finally check if your ingame brightness settings match the defaults. Should be close to this:
+Finally check if your ingame brightness settings match the defaults. Should be close to the example below. If not, preset the `Reset to Defaults` button.
 
-<img src="https://github.com/josdemmers/Diablo4Companion/assets/8627157/e3a93234-93f0-4f33-a9fd-d27feefdcb97" height="200">
+<img src="https://github.com/josdemmers/Diablo4Companion/assets/8627157/032e9499-7909-415e-ba32-362dbf053196" height="200">
 
 # Missing overlay app icon in the top left corner
 
