@@ -33,6 +33,8 @@ The exception can be solved by installing this `Media Feature Pack`.
 
 # Missing green/red dots even when overlay app icon is visible
 
+### Configuration issue
+
 This is often caused by a configuration issue, either ingame or your windows settings. 
 It's also possible the system preset is out-of-date. Press the update/download button to make sure you have the latest.
 
