@@ -47,9 +47,17 @@ To solve possible configuration issues, make sure the system preset you selected
 
 The Diablo4Companion settings for the tooltip width and the brightness threshold can be changed at the debug window.
 
-Finally check if your ingame brightness settings match the defaults. Should be close to the example below. If not, preset the `Reset to Defaults` button.
+### Brightness
+
+Check if your ingame brightness settings match the defaults. Should be close to the example below. If not, preset the `Reset to Defaults` button.
 
 <img src="https://github.com/josdemmers/Diablo4Companion/assets/8627157/032e9499-7909-415e-ba32-362dbf053196" height="200">
+
+### Item Power
+
+If everything else seems OK, and the debug images correctly show all affixes then check if you have enabled the Item Power limit. This feature ignores all items below a certain item power.
+
+<img src="https://github.com/josdemmers/Diablo4Companion/assets/8627157/bf010a39-5a35-45dc-a9a6-0e918c93faae" height="300">
 
 # Missing overlay app icon in the top left corner
 
