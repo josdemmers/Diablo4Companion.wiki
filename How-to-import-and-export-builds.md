@@ -18,6 +18,8 @@ Clicking the import button opens the following screen where you can switch betwe
 ### Instructions D4Builds
 - Go to https://d4builds.gg/ to find your build guide.
 - View the full build and copy the build id.
+  - Take for example: `https://d4builds.gg/builds/23ae9cbb-933e-4a88-999c-2241654cc8e2`
+  - The build id is then `23ae9cbb-933e-4a88-999c-2241654cc8e2`
 - Copy the build id in the app and click the add button.
 - Select your desired build to add it to Diablo4Companion.
 
@@ -25,6 +27,8 @@ Clicking the import button opens the following screen where you can switch betwe
 
 - Go to https://maxroll.gg/d4/build-guides to find your build guide.
 - Go to the D4 Planner and copy the build id.
+  - Take for example: `https://maxroll.gg/d4/planner/dqih026y`
+  - The build id is then `dqih026y`
 - Copy the build id in the app and click the add button.
 - Select your desired build to add it to Diablo4Companion.
 
