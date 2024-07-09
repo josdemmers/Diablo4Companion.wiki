@@ -10,6 +10,7 @@ Welcome to the Diablo4Companion wiki!
 - [How to create translations](https://github.com/josdemmers/Diablo4Companion/wiki/How-to-create-translations)
 - [How to import and export builds](https://github.com/josdemmers/Diablo4Companion/wiki/How-to-import-and-export-builds)
 - [How to use the merge feature](https://github.com/josdemmers/Diablo4Companion/wiki/How-to-use-the-merge-feature)
+- [How to use the trading feature](https://github.com/josdemmers/Diablo4Companion/wiki/How-to-use-the-trading-feature)
 
 ### Frequently asked questions
 
