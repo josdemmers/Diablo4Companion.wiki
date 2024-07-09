@@ -42,8 +42,15 @@ See [1440p_SMF_en](https://github.com/josdemmers/Diablo4Companion/tree/master/do
         |    tooltip_gc_square.png (optional)
         |    tooltip_gc_x.png (optional)
         |    tooltip_kb_all.png
+    |   dot-affixes_greater.png
     |   dot-affixes_normal.png
     |   dot-affixes_reroll.png
+    |   dot-affixes_temper_defensive.png
+    |   dot-affixes_temper_mobility.png
+    |   dot-affixes_temper_offensive.png
+    |   dot-affixes_temper_resource.png
+    |   dot-affixes_temper_utility.png
+    |   dot-affixes_temper_weapons.png
     |   dot-aspects_legendary.png
     |   dot-aspects_unique.png
     |   dot-socket_1.png
