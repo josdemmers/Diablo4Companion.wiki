@@ -34,7 +34,7 @@ For example:
 
 ## Folder structure
 
-See [1440p_SMF_en](https://github.com/josdemmers/Diablo4Companion/tree/master/downloads/systempresets-v3/images/1440p_SMF_en) for an example:
+See [1440p_SMF_en](https://github.com/josdemmers/Diablo4Companion/tree/master/downloads/systempresets/images/1440p_SMF_en) for an example:
 
 ```
 \---D4Companion:.
@@ -111,9 +111,9 @@ You can share your created preset with others by sending me zip file containing 
 * Or post the zip file on Discord.
 
 Another option is to create a pull request. This requires the following steps:
-1. Add your images in: [tree/master/downloads/systempresets-v3/images](https://github.com/josdemmers/Diablo4Companion/tree/master/downloads/systempresets-v3/images)
-2. Add your zip file in: [tree/master/downloads/systempresets-v3](https://github.com/josdemmers/Diablo4Companion/tree/master/downloads/systempresets-v3)
-3. Update [blob/master/downloads/systempresets-v3/systempresets.json](https://github.com/josdemmers/Diablo4Companion/blob/master/downloads/systempresets-v3/systempresets.json)
+1. Add your images in: [tree/master/downloads/systempresets/images](https://github.com/josdemmers/Diablo4Companion/tree/master/downloads/systempresets/images)
+2. Add your zip file in: [tree/master/downloads/systempresets](https://github.com/josdemmers/Diablo4Companion/tree/master/downloads/systempresets)
+3. Update [blob/master/downloads/systempresets/systempresets.json](https://github.com/josdemmers/Diablo4Companion/blob/master/downloads/systempresets/systempresets.json)
 
 ### systempresets.json
 
