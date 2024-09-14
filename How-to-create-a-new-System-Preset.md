@@ -97,7 +97,7 @@ The second pair of images we need is to detect socketed runes.
 <img src="https://github.com/josdemmers/Diablo4Companion/assets/8627157/403f5da8-912c-4182-a8a8-a9a42373a750" height="75">
 <img src="https://github.com/josdemmers/Diablo4Companion/assets/8627157/f7360c2e-861a-4c1f-86e9-5d51ff019706" height="75">
 
-1. This is the empty socket image. Name this one `dot-socket_ritual.png`.
+1. This is the socketed rune image. Name this one `dot-socket_ritual.png`.
 2. This is an example on how to create the mask image. Open the `dot-socket_ritual.png`and edit it in for example [Gimp](https://www.gimp.org/). Now make everything inside the rune white and the outside black. Save this new image as `dot-socket_ritual_mask.png`.
 3. This is the resulting `dot-socket_ritual_mask.png` image.
 4. Repeat step 1-3 for the Invocation rune and name those `dot-socket_invocation.png` and `dot-socket_invocation_mask.png`.
