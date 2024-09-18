@@ -45,6 +45,8 @@ See [1440p_SMF_en](https://github.com/josdemmers/Diablo4Companion/tree/master/do
     |   dot-affixes_greater.png
     |   dot-affixes_normal.png
     |   dot-affixes_reroll.png
+    |   dot-affixes_rune_invocation.png
+    |   dot-affixes_rune_ritual.png
     |   dot-affixes_temper_defensive.png
     |   dot-affixes_temper_mobility.png
     |   dot-affixes_temper_offensive.png
@@ -78,6 +80,9 @@ You can easily capture the required images by pressing `Shift + Windows Key + S`
 5. Save the top splitter location as `dot-splitter_top_1.png`.
 6. Save the other splitter location as `dot-splitter_1.png`.
 7. Save the `Shift` image as `tooltip_kb_all.png` in the `Tooltips` folder.
+8. From a rune item type create a `dot-affixes_rune_ritual.png`
+![dot-affixes_rune_ritual](https://github.com/user-attachments/assets/11cc9197-c44a-4dd4-abc0-c3f304c48241) and `dot-affixes_rune_invocation.png`
+![dot-affixes_rune_invocation](https://github.com/user-attachments/assets/681cccff-0675-4fef-a0f2-55804600b623) image.
 
 ### Socket images
 
