@@ -17,6 +17,14 @@ Now start the app, go to settings, and download the latest system preset matchin
 
 If you had created your own system preset see the updated [wiki](https://github.com/josdemmers/Diablo4Companion/wiki/How-to-create-a-new-System-Preset) on how to create one for v3.
 
+# How to update from v3 to v4
+
+The app will automatic update from v3 to v4. Afterwards it's recommended to delete your Builds folder.
+There are also some obsolete dlls left from v3 that you need to delete, see the list below:
+
+![image](https://github.com/user-attachments/assets/23542b15-1d4e-46eb-9962-b9b1d0e3f59f)
+
+
 # Micro stutters with High-End PC and g-sync
 
 If you experience micro stutters on a high-end PC check if you have g-sync enabled.
