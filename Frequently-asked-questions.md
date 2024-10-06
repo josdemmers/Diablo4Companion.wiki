@@ -73,3 +73,15 @@ If everything else seems OK, and the debug images correctly show all affixes the
 
 When the overlay is turned on and Diablo IV is running but you still don't see the overlay icon in the top left corner it is probably blocked by security software. The following software is known to cause problems:
 - Riot Vanguard
+
+# What do the different icon shapes mean?
+
+Circle
+* Normal icon, no special meaning.
+
+Square
+* Current affix value is below the minimal filter value.
+* Correct affix but with no specific item type. (When affix is set to `any type`)
+
+Triangle
+* Affixes that you want to have as a greater affix.
