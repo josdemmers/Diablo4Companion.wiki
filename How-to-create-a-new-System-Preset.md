@@ -57,6 +57,10 @@ See [1440p_SMF_en](https://github.com/josdemmers/Diablo4Companion/tree/master/do
     |   dot-aspects_unique.png
     |   dot-socket_1.png
     |   dot-socket_1_mask.png
+    |   dot-socket_invocation.png
+    |   dot-socket_invocation_mask.png
+    |   dot-socket_ritual.png
+    |   dot-socket_ritual_mask.png
     |   dot-splitter_1.png
     |   dot-splitter_top_1.png
 ```
