@@ -23,3 +23,4 @@ Welcome to the Diablo4Companion wiki!
 - [Missing dll exception from Emgu.CV.CvInvoke](https://github.com/josdemmers/Diablo4Companion/wiki/Frequently-asked-questions#missing-dll-exception-from-emgucvcvinvoke)
 - [Missing green/red dots even when overlay app icon is visible](https://github.com/josdemmers/Diablo4Companion/wiki/Frequently-asked-questions#missing-greenred-dots-even-when-overlay-app-icon-is-visible)
 - [Missing overlay app icon in the top left corner](https://github.com/josdemmers/Diablo4Companion/wiki/Frequently-asked-questions#missing-overlay-app-icon-in-the-top-left-corner)
+- [What do the different icon shapes mean?](https://github.com/josdemmers/Diablo4Companion/wiki/Frequently-asked-questions#what-do-the-different-icon-shapes-mean)
