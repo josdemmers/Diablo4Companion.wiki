@@ -5,36 +5,61 @@ Follow the steps on this page to create your own.
 
 ## Naming convention
 
-To keep all system presets organized the folder name should contain the resolution and relevant in-game settings, including the language.
+To keep all system presets organized the folder name should contain the resolution and relevant in-game settings.
 For example:
 ```
-2160p_HLF_en : HDR Large Font, English
-1400p_SMF_en : SDR Medium Font, English
-1080p_HSF_en : HDR Small Font, English
+1080p_HSF : HDR Small Font
+1440p_SMF : SDR Medium Font
+2160p_HLF : HDR Large Font
+```
+For the following languages the same folder can be used: 
+* Brazilian Portuguese
+* English
+* French
+* German
+* Italian
+* Polish
+* Russian
+* Spanish (AL)
+* Spanish (EU)
+* Turkish
+
+The remaining languages differ too much and require their own folder:
+* Chinese (Simplified)
+* Chinese (Traditional)
+* Japanese
+* Korean
+
+For those languages add the language code to the preset folder like this:
+```
+1440p_SMF_zhCN
+1440p_SMF_zhTW
+1440p_SMF_jaJP
+1440p_SMF_koKR
 ```
 
 ### Languages
 
 | Language | code |
 | --- | --- |
-| English | en  |
-| Brazilian Portuguese | pt-br |
-| Chinese (Simplified) | zh-CN |
-| Chinese (Traditional) | zh-CHT |
-| French | fr  |
-| German | de  |
-| Italian | it  |
-| Japanese | ja  |
-| Korean | ko  |
-| Polish | pl  |
-| Russian | ru  |
-| Spanish (EU) | es-ES |
-| Spanish (LA) | es-US |
-| Turkish | tr  |
+| English | enUS  |
+| Brazilian Portuguese | ptBR |
+| Chinese (Simplified) | zhCN |
+| Chinese (Traditional) | zhTW |
+| French | frFR  |
+| German | deDE  |
+| Italian | itIT  |
+| Japanese | jaJP  |
+| Korean | koKR  |
+| Polish | plPL  |
+| Russian | ruRU  |
+| Spanish (EU) | esES |
+| Spanish (LA) | esUS |
+| Turkish | trTR  |
 
 ## Folder structure
 
-See [1440p_SMF_en](https://github.com/josdemmers/Diablo4Companion/tree/master/downloads/systempresets/images/1440p_SMF_en) for an example:
+See [1440p_SMF](https://github.com/josdemmers/Diablo4Companion/tree/master/downloads/systempresets/images/1440p_SMF) for an example:
 
 ```
 \---D4Companion:.
@@ -70,6 +95,12 @@ This folder contains images to recognize the item tooltip.
 Make sure to use the file names as shown in the example.
 - For keyboard/mouse: `tooltip_kb_all.png`
 - For game controllers: `tooltip_gc_*`. e.g. `tooltip_gc_square.png` or `tooltip_gc_x.png`
+
+The default tooltip image is `tooltip_kb_all.png`, when a language requires a different image you can add the language code to the name. The app will then automatically use the correct image. For example:
+* tooltip_kb_all_esES.png
+* tooltip_kb_all_esMX.png
+* tooltip_kb_all_frFR.png
+* tooltip_kb_all_itIT.png
 
 ## Capture images
 
@@ -140,7 +171,6 @@ Another option is to create a pull request. This requires the following steps:
 * FileName: Name of the zip file.
 * Resolution: In-game setting.
 * Config: In-game setting.
-* Language: In-game setting. (See [languages](https://github.com/josdemmers/Diablo4Companion/wiki/How-to-create-a-new-System-Preset#languages))
 * TooltipWidth: App setting. (See debug)
 * BrightnessThreshold: App setting. (See debug)
 * Affix Area Height Offset (Top): App setting. (See debug)
