@@ -1,4 +1,4 @@
-# Diablo IV Companion - The Inventory Manager 
+# Diablo IV Companion
 
 Welcome to the Diablo4Companion wiki!
 
