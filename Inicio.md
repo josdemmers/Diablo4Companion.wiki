@@ -17,9 +17,9 @@
 
 ### Preguntas más frecuentes
 
-- [Cómo activar la compatibilidad con Mando](https://github.com/josdemmers/Diablo4Companion/wiki/Frequently-asked-questions#how-to-enable-controller-support)
-- [Micro tirones con PC de gama alta y g-sync](https://github.com/josdemmers/Diablo4Companion/wiki/Frequently-asked-questions#micro-stutters-with-high-end-pc-and-g-sync)
-- [Missing dll exception from Emgu.CV.CvInvoke](https://github.com/josdemmers/Diablo4Companion/wiki/Frequently-asked-questions#missing-dll-exception-from-emgucvcvinvoke)
-- [Faltan puntos verdes/rojos incluso cuando el icono del Overlay de la aplicación está visible.](https://github.com/josdemmers/Diablo4Companion/wiki/Frequently-asked-questions#missing-greenred-dots-even-when-overlay-app-icon-is-visible)
-- [Falta el icono de la aplicación(Overlay) en la esquina superior izquierda](https://github.com/josdemmers/Diablo4Companion/wiki/Frequently-asked-questions#missing-overlay-app-icon-in-the-top-left-corner)
-- [¿Qué significan las diferentes formas de los iconos?](https://github.com/josdemmers/Diablo4Companion/wiki/Frequently-asked-questions#what-do-the-different-icon-shapes-mean)
+- [Cómo activar la compatibilidad con Mando](https://github.com/josdemmers/Diablo4Companion/wiki/Preguntas-m%C3%A1s-frecuentes#c%C3%B3mo-activar-la-compatibilidad-con-mando)
+- [Micro tirones con PC de gama alta y g-sync](https://github.com/josdemmers/Diablo4Companion/wiki/Preguntas-m%C3%A1s-frecuentes#micro-tirones-con-pc-de-gama-alta-y-g-sync)
+- [Missing dll exception from Emgu.CV.CvInvoke](https://github.com/josdemmers/Diablo4Companion/wiki/Preguntas-m%C3%A1s-frecuentes#missing-dll-exception-from-emgucvcvinvoke)
+- [Faltan puntos verdes/rojos incluso cuando el icono del Overlay de la aplicación está visible.](https://github.com/josdemmers/Diablo4Companion/wiki/Preguntas-m%C3%A1s-frecuentes#faltan-puntos-verdesrojos-incluso-cuando-el-icono-overlay-de-la-aplicaci%C3%B3n-est%C3%A1-visible)
+- [Falta el icono de la aplicación(Overlay) en la esquina superior izquierda](https://github.com/josdemmers/Diablo4Companion/wiki/Preguntas-m%C3%A1s-frecuentes#falta-el-icono-de-la-aplicaci%C3%B3noverlay-en-la-esquina-superior-izquierda)
+- [¿Qué significan las diferentes formas de los iconos?](https://github.com/josdemmers/Diablo4Companion/wiki/Preguntas-m%C3%A1s-frecuentes#qu%C3%A9-significan-las-diferentes-formas-de-los-iconos)
