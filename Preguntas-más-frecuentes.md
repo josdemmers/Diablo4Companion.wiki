@@ -1,87 +1,87 @@
-# How to enable controller support
+# Cómo activar la compatibilidad con Mando
 
-Go to settings and turn on `Controller Mode`.
+Ve a ajustes y activa el `Modo Mando`.
 
 <img src="https://github.com/josdemmers/Diablo4Companion/assets/8627157/385a61ab-fb31-485b-83cf-86d02d352350" height="300">
 
-Press the configuration icon add the icon(s) matching your controller.
+Pulse el icono de configuración y añada el icono o iconos correspondientes a su Mando.
 
 <img src="https://github.com/josdemmers/Diablo4Companion/assets/8627157/9bc013f7-d385-4f2c-a235-08eaa644901b" height="300">
 
-# How to update from v2 to v3
+# Cómo actualizar de v2 a v3
 
-The app will automatic update from v2 to v3. Afterwards it's recommended to delete you system preset folder.
-For example `.\Diablo4Companion\Images\1440p_SMF_en`.
+La aplicación se actualizará automáticamente de v2 a v3. Después se recomienda borrar la carpeta de preajustes del sistema.
+Por ejemplo: `.\Diablo4Companion\Images\1440p_SMF_en`.
 
-Now start the app, go to settings, and download the latest system preset matching your resolution. This will download the v3 compatible system preset.
+Ahora inicia la aplicación, ve a ajustes y descarga el último preajuste del sistema que coincida con tu resolución. Esto descargará el preajuste de sistema compatible con v3.
 
-If you had created your own system preset see the updated [wiki](https://github.com/josdemmers/Diablo4Companion/wiki/How-to-create-a-new-System-Preset) on how to create one for v3.
+Si ha creado su propio preajuste del sistema, consulta la actualización [wiki](https://github.com/josdemmers/Diablo4Companion/wiki/How-to-create-a-new-System-Preset) sobre cómo crear uno para v3.
 
-# How to update from v3 to v4
+# Cómo actualizar de v3 a v4
 
-The app will automatic update from v3 to v4. Afterwards it's recommended to delete your Builds folder.
-There are also some obsolete dlls left from v3 that you need to delete, see the list below:
+La aplicación se actualizará automáticamente de v3 a v4. Después se recomienda borrar la carpeta Builds.
+También hay algunas dlls obsoletas de la v3 que necesitas borrar, mira la lista de abajo:
 
 ![image](https://github.com/user-attachments/assets/23542b15-1d4e-46eb-9962-b9b1d0e3f59f)
 
 
-# Micro stutters with High-End PC and g-sync
+# Micro tirones con PC de gama alta y g-sync
 
-If you experience micro stutters on a high-end PC check if you have g-sync enabled.
-The Diablo IV Companion App is not compatible with g-sync. So far the only workaround is to turn this feature off.
+Si experimentas tirones en un PC de gama alta, comprueba si tienes g-sync activado.
+La aplicación Diablo IV Companion no es compatible con g-sync. Hasta ahora, la única solución es desactivar esta función.
 
 # Missing dll exception from Emgu.CV.CvInvoke
 
 `System.TypeInitializationException: The type initializer for 'Emgu.CV.CvInvoke' threw an exception.
  ---> System.DllNotFoundException: Dll was not found.`
 
-Emgu.CV has a dependency on `cvextern`, which requires multiple dlls from the Windows `Media Feature Pack`.
-This is not installed by default for Windows version `Windows Pro N`.
-The exception can be solved by installing this `Media Feature Pack`.
+Emgu.CV es una dependencia de `cvextern`, que requiere múltiples dlls de Windows `Media Feature Pack`.
+Este no está instalado por defecto para la versión de Windows `Windows Pro N`.
+La excepción puede solucionarse instalando este `Media Feature Pack`.
 
-# Missing green/red dots even when overlay app icon is visible
+# Faltan puntos verdes/rojos incluso cuando el icono Overlay de la aplicación está visible.
 
-### Configuration issue
+### Problemas de configuración
 
-This is often caused by a configuration issue, either ingame or your app settings. 
-It's also possible the system preset is out-of-date. Press the update/download button to make sure you have the latest.
+Esto suele deberse a un problema de configuración, ya sea en el juego o en los ajustes de la aplicación. 
+También es posible que el preajuste del sistema no esté actualizado. Pulsa el botón de actualización/descarga para asegurarte de que tienes la última versión.
 
-To solve possible configuration issues, make sure the system preset you selected matches your ingame settings.
+Para resolver posibles problemas de configuración, asegúrate de que el preajuste del sistema que has seleccionado coincide con tu configuración dentro del juego.
 
 <img src="https://github.com/josdemmers/Diablo4Companion/assets/8627157/63be95e9-a95c-4b60-bda8-919f74ced8bd" height="200">
 
-- Resolution
-- Font size
-- SDR or HDR
-- Language
+- Resolución
+- Tamaño de la fuente
+- SDR o HDR
+- Idioma
 
-The Diablo4Companion settings for the tooltip width and the brightness threshold can be changed at the debug window.
+Los ajustes de Diablo4Companion para la anchura de la información sobre herramientas y el umbral de brillo se pueden cambiar en la sección de Debug.
 
-### Brightness
+### Brillo
 
-Check if your ingame brightness settings match the defaults. Should be close to the example below. If not, preset the `Reset to Defaults` button.
+Comprueba si tus ajustes de brillo dentro del juego coinciden con los predeterminados. Debería ser parecido al ejemplo de abajo. Si no es así, pulsa el botón `Reiniciar por defecto`.
 
 <img src="https://github.com/josdemmers/Diablo4Companion/assets/8627157/032e9499-7909-415e-ba32-362dbf053196" height="200">
 
-### Item Power
+### Poder de Objeto
 
-If everything else seems OK, and the debug images correctly show all affixes then check if you have enabled the Item Power limit. This feature ignores all items below a certain item power.
+Si todo lo demás parece estar bien, y las imágenes de depuración muestran correctamente todos los afijos, entonces comprueba si has activado el límite de potencia de objeto. Esta característica ignora todos los objetos por debajo de un cierto poder de objeto.
 
 <img src="https://github.com/josdemmers/Diablo4Companion/assets/8627157/bf010a39-5a35-45dc-a9a6-0e918c93faae" height="300">
 
-# Missing overlay app icon in the top left corner
+# Falta el icono de la aplicación(Overlay) en la esquina superior izquierda
 
-When the overlay is turned on and Diablo IV is running but you still don't see the overlay icon in the top left corner it is probably blocked by security software. The following software is known to cause problems:
+Cuando el Overlay está activado y Diablo IV se está ejecutando pero aún no ves el icono del Overlay en la esquina superior izquierda, es probable que esté bloqueado por software de seguridad. El siguiente software es conocido por causar problemas:
 - Riot Vanguard
 
-# What do the different icon shapes mean?
+# ¿Qué significan las diferentes formas de los iconos?
 
-Circle
-* Normal icon, no special meaning.
+Circulo
+* Icono normal, sin significado especial.
 
-Square
-* Current affix value is below the minimal filter value.
-* Correct affix but with no specific item type. (When affix is set to `any type`)
+Cuadrado
+* El valor actual del afijo está por debajo del valor mínimo del filtro.
+* Afijo correcto pero sin tipo de elemento específico. (Cuando el afijo está configurado como «cualquier tipo»)
 
-Triangle
-* Affixes that you want to have as a greater affix.
+Triangulo
+* Afijos que desea tener como afijo mayor.
